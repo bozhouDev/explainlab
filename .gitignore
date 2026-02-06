@@ -1,0 +1,11 @@
+.DS_Store
+.secrets/
+
+# Node
+node_modules/
+out/
+dist/
+
+# Env
+.env
+.env.*
