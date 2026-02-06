@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "fps": 30,
+    "bufferSeconds": 0.6,
+    "captionTiming": "timeline",
+    "captionSafeAreaRatio": 0.2,
+    "totalSeconds": 10,
+    "totalFrames": 300,
+    "maxTotalSeconds": 180,
+    "warnings": []
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "title": "Demo 镜头",
+      "audio": "data/voiceover/scene-01.wav",
+      "ttsSeconds": 10,
+      "bufferSeconds": 0.6,
+      "durationSeconds": 10.6,
+      "durationInFrames": 318,
+      "startSeconds": 0,
+      "endSeconds": 10.6,
+      "startFrame": 0,
+      "endFrame": 318
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@openclaw/video-explainer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync-assets": "node ./scripts/sync-assets.mjs",
+    "studio": "node ./scripts/studio.mjs",
+    "render": "node ./scripts/render.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@remotion/captions": "4.0.414",
+    "@remotion/media": "4.0.414",
+    "@remotion/three": "4.0.414",
+    "@remotion/transitions": "4.0.414",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.414",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.414",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.182.0",
+    "typescript": "^5.9.3"
+  }
+}

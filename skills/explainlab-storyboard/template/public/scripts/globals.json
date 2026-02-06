@@ -1,0 +1,86 @@
+{
+  "version": "v2",
+  "project": {
+    "title": "视频模板",
+    "audience": "通用",
+    "topic": "Remotion 白板视频模板",
+    "goal": "快速复制并专注镜头代码"
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "maxTotalSeconds": 180
+  },
+  "coordinateSystem": {
+    "unit": "ratio",
+    "range": [
+      0,
+      1
+    ],
+    "basis": "canvas",
+    "notes": "position.x/y 与 size.w/h 均为相对画布的比例值"
+  },
+  "background": {
+    "type": "grid",
+    "paperColor": "#f5f5f5",
+    "gridColor": "#e1e1e1",
+    "gridSizePx": 80
+  },
+  "palette": {
+    "ink": "#1f2937",
+    "mutedInk": "#4b5563",
+    "accent": "#2aabee",
+    "ok": "#16a34a",
+    "warn": "#f59e0b"
+  },
+  "lineStyle": {
+    "strokeWidthPx": 4,
+    "handDrawnJitterPx": 2
+  },
+  "typography": {
+    "headline": {
+      "font": "handwritten",
+      "sizePx": 64,
+      "color": "#1f2937"
+    },
+    "body": {
+      "font": "handwritten",
+      "sizePx": 40,
+      "color": "#1f2937"
+    }
+  },
+  "transitions": {
+    "default": {
+      "type": "fade",
+      "durationMs": 400
+    }
+  },
+  "components": {
+    "Asset": {
+      "status": "new",
+      "path": "src/whiteboard/primitives/Asset.tsx",
+      "notes": "通用图片/SVG组件（img/svg）"
+    },
+    "Card": {
+      "status": "existing",
+      "path": "src/whiteboard/primitives/Card.tsx"
+    },
+    "TitleText": {
+      "status": "existing",
+      "path": "src/whiteboard/primitives/TitleText.tsx"
+    },
+    "Icon": {
+      "status": "existing",
+      "path": "src/whiteboard/primitives/Icon.tsx"
+    },
+    "Arrow": {
+      "status": "existing",
+      "path": "src/whiteboard/primitives/Arrow.tsx"
+    },
+    "StickyNote": {
+      "status": "existing",
+      "path": "src/whiteboard/primitives/StickyNote.tsx"
+    }
+  }
+}
